@@ -1,0 +1,6 @@
+{
+  "name": "Foundry AI",
+  "description": "Build, configure, and chat with custom Gemini-powered AI assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
